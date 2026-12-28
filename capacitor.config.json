@@ -1,0 +1,8 @@
+{
+  "appId": "cl.sebastian.liderjuego",
+  "appName": "Lider de Sebastián",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
